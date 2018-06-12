@@ -53,5 +53,58 @@
 <td>必传</td>
 </tr>
 </table>
-
+<h3>入参示例</h3>
+<pre>
+{
+	"location_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
+	"username":"阿峰",
+	"sex":"1",
+	"address":"哈尔滨南岗区学府路",
+	"ip":"34.234.123.122",
+	"device":"iphone",
+	"avatarUrl":"https://wx.qlogo.cn/mmopen/vi_32/Q0j4TwGTfTLSf9eVs6Qp5SkeeibperoiawRdWqGFiblh9oIb8EXRP6vyJexcdlqDCIkM9VkkpiaajKpFDwoUuHqDhQ/132"
+}
+</pre>
+<h3>出参字段</h3>
+<table>
+<tr>
+<td>字段</td>
+<td>类型</td>
+<td>含义</td>
+<td>备注</td>
+</tr>
+<tr>
+<td>code</td>
+<td>string</td>
+<td>状态码</td>
+<td>200成功 400失败</td>
+</tr>
+<tr>
+<td>msg</td>
+<td>string</td>
+<td>状态信息</td>
+<td>无</td>
+</tr>
+<tr>
+<td>time</td>
+<td>long</td>
+<td>格林威治时间1970年01月01日00时00分00秒到现在的毫秒数</td>
+<td>无</td>
+</tr>
+<tr>
+<td>data</td>
+<td>jsonObject</td>
+<td>返回的数据</td>
+<td>无</td>
+</tr>
+</table>
+<h3>出参示例</h3>
+<pre>
+{
+"code":"200",
+"msg":"用户注册成功",
+"time":1528777676503,
+"data":null
+}
+</pre>
 
