@@ -133,6 +133,12 @@
 <td>100</td>
 <td>任务地址距离用户当前地址的距离</td>
 </tr>
+<tr>
+<td>create_time</td>
+<td>long</td>
+<td>13</td>
+<td>当前时间的时间戳</td>
+</tr>
 </table>
 <h3>sql</h3>
 <pre>
@@ -158,6 +164,7 @@ CREATE TABLE `taskinfo` (
   `longitude` double(20,10) DEFAULT '0.0000000000',
   `latitude` double(20,10) DEFAULT '0.0000000000',
   `distance` double(100,30) DEFAULT '0.000000000000000000000000000000',
+  `create_time` bigint(13) DEFAULT '0',
   PRIMARY KEY (`tlocation_id`),
   KEY `in_status` (`status`) USING BTREE,
   KEY `in_tcreate_time` (`tcreate_time`) USING BTREE,
