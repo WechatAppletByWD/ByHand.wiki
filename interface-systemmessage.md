@@ -1,6 +1,6 @@
 # 系统公告接口
 <h2>系统公告接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/newSystemMessage</h3>
+<h3>接口地址:http://address/ByHand/newSystemMessage</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -79,7 +79,7 @@
 }
 </pre>
 <h2>重新编辑系统公告接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/systemMessageUpdate</h3>
+<h3>接口地址:http://address/ByHand/systemMessageUpdate</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -165,7 +165,7 @@
 }
 </pre>
 <h2>通过id查询系统公告接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/systemMessageById</h3>
+<h3>接口地址:http://address/ByHand/systemMessageById</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -184,7 +184,7 @@
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/suggestionById?sm_id=7fe56369-396e-4111-8a50-0513c090285b
+http://address/ByHand/suggestionById?sm_id=7fe56369-396e-4111-8a50-0513c090285b
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -272,7 +272,7 @@ http://pxyu.xin:8080/ByHand/suggestionById?sm_id=7fe56369-396e-4111-8a50-0513c09
 }
 </pre>
 <h2>获取系统公告接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/getSystemMessage</h3>
+<h3>接口地址:http://address/ByHand/getSystemMessage</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -297,7 +297,7 @@ http://pxyu.xin:8080/ByHand/suggestionById?sm_id=7fe56369-396e-4111-8a50-0513c09
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/getSystemMessage?start=0&length=2
+http://address/ByHand/getSystemMessage?start=0&length=2
 </pre>
 <h3>出参字段</h3>
 <table>
