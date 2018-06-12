@@ -74,13 +74,16 @@
 <h3>入参示例</h3>
 <pre>
 {
-	"location_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
-	"username":"阿峰",
-	"sex":"1",
-	"address":"哈尔滨南岗区学府路",
-	"ip":"34.234.123.122",
-	"device":"iphone",
-	"avatarUrl":"https://wx.qlogo.cn/mmopen/vi_32/Q0j4TwGTfTLSf9eVs6Qp5SkeeibperoiawRdWqGFiblh9oIb8EXRP6vyJexcdlqDCIkM9VkkpiaajKpFDwoUuHqDhQ/132"
+	"title":"xxx",
+	"content":"xxx",
+	"tcreate_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
+	"type":"1",
+	"tavatarUrl":"xxx",
+	"reward":"5",
+	"timeLimit":"2018-06-11 18:39:31.0000",
+	"taddress":"xx",
+	"longitude":"12",
+	"latitude":"22"
 }
 </pre>
 <h3>出参字段</h3>
@@ -120,13 +123,13 @@
 <pre>
 {
 "code":"200",
-"msg":"用户注册成功",
+"msg":"生成任务成功",
 "time":1528777676503,
 "data":null
 }
 </pre>
-<h2>编辑用户信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/userUpdate</h3>
+<h2>编辑任务信息接口</h2>
+<h3>接口地址:http://pxyu.xin:8080/ByHand/taskUpdate</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -137,51 +140,86 @@
 <td>备注</td>
 </tr>
 <tr>
-<td>location_id</td>
+<td>tlocation_id</td>
 <td>string</td>
-<td>用户id</td>
+<td>任务id</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>wechat</td>
+<td>title</td>
 <td>string</td>
-<td>用户微信号</td>
+<td>任务标题</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>qq</td>
+<td>content</td>
 <td>string</td>
-<td>用户qq</td>
+<td>任务内容</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>tel</td>
+<td>tcreate_id</td>
 <td>string</td>
-<td>用户电话号</td>
+<td>任务发布人id</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>ip</td>
-<td>string</td>
-<td>用户登录设备ip地址</td>
+<td>type</td>
+<td>Integer</td>
+<td>任务类型</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>device</td>
+<td>tavatarUrl</td>
 <td>string</td>
-<td>用户使用的设备型号</td>
+<td>任务图片url</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>reward</td>
+<td>double</td>
+<td>佣金</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>timeLimit</td>
+<td>string</td>
+<td>任务时限</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>taddress</td>
+<td>string</td>
+<td>任务地址</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>longitude</td>
+<td>double</td>
+<td>任务地址经度</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>latitude</td>
+<td>double</td>
+<td>任务地址纬度</td>
 <td>必传</td>
 </tr>
 </table>
 <h3>入参示例</h3>
 <pre>
 {
-	"location_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
-	"wechat":"dhf_2022yiee",
-	"qq":"56438912",
-	"tel":"18867453321",
-	"ip":"34.234.123.122",
-	"device":"iphone"
+    "tlocation_id":"13d280b1-52e6-4ac0-b806-74b278eae712",
+	"title":"xxxxxx",
+	"content":"xxx",
+	"tcreate_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
+	"type":"1",
+	"tavatarUrl":"xxx",
+	"reward":"5",
+	"timeLimit":"2018-06-11 18:39:31.0000",
+	"taddress":"xx",
+	"longitude":"12",
+	"latitude":"22"
 }
 </pre>
 <h3>出参字段</h3>
@@ -221,13 +259,13 @@
 <pre>
 {
 "code":"200",
-"msg":"完善个人信息成功",
+"msg":"重新编辑任务成功",
 "time":1528777676503,
 "data":null
 }
 </pre>
-<h2>编辑用户地址信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/userUpdateAddress</h3>
+<h2>获得所有任务信息接口</h2>
+<h3>接口地址:http://pxyu.xin:8080/ByHand/getAllTasks</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -238,24 +276,22 @@
 <td>备注</td>
 </tr>
 <tr>
-<td>location_id</td>
-<td>string</td>
-<td>用户id</td>
+<td>start</td>
+<td>int</td>
+<td>起始位置</td>
 <td>必传</td>
 </tr>
 <tr>
-<td>address</td>
-<td>string</td>
-<td>用户地址</td>
+<td>length</td>
+<td>int</td>
+<td>信息长度</td>
 <td>必传</td>
 </tr>
 </table>
 <h3>入参示例</h3>
+<h4>start==-1&&length==-1时，返回所有的任务信息</h4>
 <pre>
-{
-	"location_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
-	"address":"学福路"
-}
+http://pxyu.xin:8080/ByHand/getAllTasks?start=0&length=1
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -284,19 +320,177 @@
 <td>无</td>
 </tr>
 <tr>
-<td>object</td>
+<td>data</td>
 <td>jsonObject</td>
 <td>返回的数据</td>
 <td>无</td>
+</tr>
+<tr>
+<td>tlocation_id</td>
+<td>string</td>
+<td>任务id</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>title</td>
+<td>string</td>
+<td>任务标题</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>content</td>
+<td>string</td>
+<td>任务内容</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>status</td>
+<td>Integer</td>
+<td>任务状态（具体请看任务表定义)</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>tcreate_time</td>
+<td>string</td>
+<td>任务发布时间</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>tend_time</td>
+<td>string</td>
+<td>任务结束时间</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>tcancel_time</td>
+<td>string</td>
+<td>任务撤销时间</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>tcreate_id</td>
+<td>string</td>
+<td>任务发布人id</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>tincept_id</td>
+<td>string</td>
+<td>任务接收人id</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>type</td>
+<td>Integer</td>
+<td>任务类型</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>tavatarUrl</td>
+<td>string</td>
+<td>任务图片url</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>reward</td>
+<td>double</td>
+<td>佣金</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>timeLimit</td>
+<td>string</td>
+<td>任务时限</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>msg</td>
+<td>Integer</td>
+<td>信息(具体忘记了)</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>taddress</td>
+<td>string</td>
+<td>任务地址</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>avatarUrl</td>
+<td>string</td>
+<td>用户图片url</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>tincept_time</td>
+<td>string</td>
+<td>任务接收时间</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>tachieve_time</td>
+<td>string</td>
+<td>任务结束时间</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>longitude</td>
+<td>double</td>
+<td>任务地址经度</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>latitude</td>
+<td>double</td>
+<td>任务地址纬度</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>distance</td>
+<td>double</td>
+<td>任务地址距用户地址的距离</td>
+<td>必传</td>
+</tr>
+<tr>
+<td>create_time</td>
+<td>long</td>
+<td>任务创建时间的时间戳</td>
+<td>必传</td>
 </tr>
 </table>
 <h3>出参示例</h3>
 <pre>
 {
 "code":"200",
-"msg":"更改用户地址成功",
-"time":1528777676503,
-"object":null
+"msg":"获取任务表里的任务成功",
+"time":1528789277868,
+"data":
+[
+{
+"tlocation_id":"11221212121",
+"title":"DFSD",
+"content":"12312",
+"status":-1,
+"tcreate_time":"2018-06-05 08:38:22.0",
+"tend_time":"2018-06-12 08:41:12.0",
+"tcancel_time":null,
+"tcreate_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
+"tincept_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
+"type":0,
+"tavatarUrl":"",
+"avatarUrl":"",
+"reward":0.0,
+"tincept_time":null,
+"tachieve_time":null,
+"timeLimit":null,
+"msg":0,
+"taddress":"",
+"longitude":0.0,
+"latitude":0.0,
+"distance":18120.93804292901,
+"create_time":0
+}
+]
 }
 </pre>
 <h2>获取所有用户信息接口</h2>
