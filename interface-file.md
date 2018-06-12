@@ -1,6 +1,6 @@
 # 图片上传接口
 ## 任务图片上传接口
-<h3>接口地址:http://pxyu.xin:8080/ByHand/fileUpload</h3>
+<h3>接口地址:http://address/ByHand/fileUpload</h3>
 <h3>Method:post</h3>
 <h3>出参字段</h3>
 <table>
@@ -81,7 +81,7 @@
 {
 "id":0,
 "path":"/root/apache-tomcat-8.0.52/webapps/upload/54b783f7-8178-4e8a-897c-4399e18e7b31.jpg",
-"url":"http://pxyu.xin:8080/upload/54b783f7-8178-4e8a-897c-4399e18e7b31.jpg",
+"url":"http://address/upload/54b783f7-8178-4e8a-897c-4399e18e7b31.jpg",
 "filename":"54b783f7-8178-4e8a-897c-4399e18e7b31.jpg",
 "upload_time":"2018-06-12 18:53:50",
 "priority":0
@@ -89,7 +89,7 @@
 }
 </pre>
 <h2>系统图片上传接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/fileUploads</h3>
+<h3>接口地址:http://address/ByHand/fileUploads</h3>
 <h3>Method:post</h3>
 <h3>出参字段</h3>
 <table>
@@ -164,7 +164,7 @@
 {
 "id":0,
 "path":"/root/apache-tomcat-8.0.52/webapps/system/82f844c1-bc89-451f-96ae-11fcb0b8fd77.jpg",
-"url":"http://pxyu.xin:8080/system/82f844c1-bc89-451f-96ae-11fcb0b8fd77.jpg",
+"url":"http://address/system/82f844c1-bc89-451f-96ae-11fcb0b8fd77.jpg",
 "filename":"82f844c1-bc89-451f-96ae-11fcb0b8fd77.jpg",
 "upload_time":"2018-06-12 19:00:39"
 }
