@@ -1,10 +1,10 @@
 # api管理接口
 ## 获取所有api的接口(前端)
-<h3>接口地址:http://pxyu.xin:8080/ByHand/getAllApi</h3>
+<h3>接口地址:http://address/ByHand/getAllApi</h3>
 <h3>Method:get</h3>
 <h3>示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/getAllApi
+http://address/ByHand/getAllApi
 </pre>
 <h3>出参字段</h3>
 <table>
