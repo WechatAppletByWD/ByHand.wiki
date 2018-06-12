@@ -665,7 +665,7 @@ http://pxyu.xin:8080/ByHand/userExits?location_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g
 <pre>
 {
 "code":"200",
-"msg":"返回个人信息成功",
+"msg":"用户存在",
 "time":1528779172702,
 "data":null
 }
