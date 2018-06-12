@@ -1,6 +1,6 @@
 # 任务接口文档
 <h2>生成新任务接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/newTask</h3>
+<h3>接口地址:http://address/ByHand/newTask</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -129,7 +129,7 @@
 }
 </pre>
 <h2>编辑任务信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskUpdate</h3>
+<h3>接口地址:http://address/ByHand/taskUpdate</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -265,7 +265,7 @@
 }
 </pre>
 <h2>获得所有任务信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/getAllTasks</h3>
+<h3>接口地址:http://address/ByHand/getAllTasks</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -291,7 +291,7 @@
 <h3>入参示例</h3>
 <h4>start==-1&&length==-1时，返回所有的任务信息</h4>
 <pre>
-http://pxyu.xin:8080/ByHand/getAllTasks?start=0&length=1
+http://address/ByHand/getAllTasks?start=0&length=1
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -494,7 +494,7 @@ http://pxyu.xin:8080/ByHand/getAllTasks?start=0&length=1
 }
 </pre>
 <h2>根据任务status,任务latitude,longitude获得所有任务信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/getConditionalTasks</h3>
+<h3>接口地址:http://address/ByHand/getConditionalTasks</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -537,7 +537,7 @@ http://pxyu.xin:8080/ByHand/getAllTasks?start=0&length=1
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/getConditionalTasks?start=0&length=3&status=0&longitude=12&latitude=0
+http://address/ByHand/getConditionalTasks?start=0&length=3&status=0&longitude=12&latitude=0
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -740,7 +740,7 @@ http://pxyu.xin:8080/ByHand/getConditionalTasks?start=0&length=3&status=0&longit
 }
 </pre>
 <h2>通过用户id查询该用户发布接收的任务信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskByLocationId</h3>
+<h3>接口地址:http://address/ByHand/taskByLocationId</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -759,7 +759,7 @@ http://pxyu.xin:8080/ByHand/getConditionalTasks?start=0&length=3&status=0&longit
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/taskByLocationId?location_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g
+http://address/ByHand/taskByLocationId?location_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -986,7 +986,7 @@ content":"xxx",
 }
 </pre>
 <h2>通过任务状态查询任务信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskByStatus</h3>
+<h3>接口地址:http://address/ByHand/taskByStatus</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -1005,7 +1005,7 @@ content":"xxx",
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/taskByStatus?status=0
+http://address/ByHand/taskByStatus?status=0
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -1207,7 +1207,7 @@ http://pxyu.xin:8080/ByHand/taskByStatus?status=0
 }
 </pre>
 <h2>通过任务发布人查询任务信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskByTCreateId</h3>
+<h3>接口地址:http://address/ByHand/taskByTCreateId</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -1226,7 +1226,7 @@ http://pxyu.xin:8080/ByHand/taskByStatus?status=0
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/taskByTCreateId?tcreate_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g
+http://address/ByHand/taskByTCreateId?tcreate_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -1453,7 +1453,7 @@ content":"xxx",
 }
 </pre>
 <h2>通过任务发布时间查询任务信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskByTCreateTime</h3>
+<h3>接口地址:http://address/ByHand/taskByTCreateTime</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -1472,7 +1472,7 @@ content":"xxx",
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/taskByTCreateTime?tcreate_time=2018-06-05 08:38:22.0000
+http://address/ByHand/taskByTCreateTime?tcreate_time=2018-06-05 08:38:22.0000
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -1675,7 +1675,7 @@ http://pxyu.xin:8080/ByHand/taskByTCreateTime?tcreate_time=2018-06-05 08:38:22.0
 }
 </pre>
 <h2>通过任务接收人查询任务信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskByTInceptId</h3>
+<h3>接口地址:http://address/ByHand/taskByTInceptId</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -1694,7 +1694,7 @@ http://pxyu.xin:8080/ByHand/taskByTCreateTime?tcreate_time=2018-06-05 08:38:22.0
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/taskByTInceptId?tincept_id=22
+http://address/ByHand/taskByTInceptId?tincept_id=22
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -1897,7 +1897,7 @@ http://pxyu.xin:8080/ByHand/taskByTInceptId?tincept_id=22
 }
 </pre>
 <h2>通过任务id查询任务信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskByTLocationId</h3>
+<h3>接口地址:http://address/ByHand/taskByTLocationId</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -1916,7 +1916,7 @@ http://pxyu.xin:8080/ByHand/taskByTInceptId?tincept_id=22
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/taskByTLocationId?tlocation_id=13d280b1-52e6-4ac0-b806-74b278eae712</pre>
+http://address/ByHand/taskByTLocationId?tlocation_id=13d280b1-52e6-4ac0-b806-74b278eae712</pre>
 <h3>出参字段</h3>
 <table>
 <tr>
@@ -2116,7 +2116,7 @@ http://pxyu.xin:8080/ByHand/taskByTLocationId?tlocation_id=13d280b1-52e6-4ac0-b8
 }
 </pre>
 <h2>通过任务发布类型查询任务信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskByType</h3>
+<h3>接口地址:http://address/ByHand/taskByType</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -2135,7 +2135,7 @@ http://pxyu.xin:8080/ByHand/taskByTLocationId?tlocation_id=13d280b1-52e6-4ac0-b8
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/taskByType?type=1
+http://address/ByHand/taskByType?type=1
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -2338,7 +2338,7 @@ http://pxyu.xin:8080/ByHand/taskByType?type=1
 }
 </pre>
 <h2>任务完成接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskAchieve</h3>
+<h3>接口地址:http://address/ByHand/taskAchieve</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -2363,7 +2363,7 @@ http://pxyu.xin:8080/ByHand/taskByType?type=1
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/taskAchieve?location_id=2211111&tlocation_id=11221212121
+http://address/ByHand/taskAchieve?location_id=2211111&tlocation_id=11221212121
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -2408,7 +2408,7 @@ http://pxyu.xin:8080/ByHand/taskAchieve?location_id=2211111&tlocation_id=1122121
 }
 </pre>
 <h2>取消任务接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskCancel</h3>
+<h3>接口地址:http://address/ByHand/taskCancel</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -2433,7 +2433,7 @@ http://pxyu.xin:8080/ByHand/taskAchieve?location_id=2211111&tlocation_id=1122121
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/taskCancel?tlocation_id=13d280b1-52e6-4ac0-b806-74b278eae712&location_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g</pre>
+http://address/ByHand/taskCancel?tlocation_id=13d280b1-52e6-4ac0-b806-74b278eae712&location_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g</pre>
 <h3>出参字段</h3>
 <table>
 <tr>
@@ -2476,7 +2476,7 @@ http://pxyu.xin:8080/ByHand/taskCancel?tlocation_id=13d280b1-52e6-4ac0-b806-74b2
 }
 </pre>
 <h2>接单接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskIncept</h3>
+<h3>接口地址:http://address/ByHand/taskIncept</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -2501,7 +2501,7 @@ http://pxyu.xin:8080/ByHand/taskCancel?tlocation_id=13d280b1-52e6-4ac0-b806-74b2
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/taskIncept?tlocation_id=xxxxxxxxxxxx&tincept_id=o-1EY4-QLLANLU7ZPxVTWw6g</pre>
+http://address/ByHand/taskIncept?tlocation_id=xxxxxxxxxxxx&tincept_id=o-1EY4-QLLANLU7ZPxVTWw6g</pre>
 <h3>出参字段</h3>
 <table>
 <tr>
@@ -2545,7 +2545,7 @@ http://pxyu.xin:8080/ByHand/taskIncept?tlocation_id=xxxxxxxxxxxx&tincept_id=o-1E
 }
 </pre>
 <h2>接单后取消接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/taskInceptCancel</h3>
+<h3>接口地址:http://address/ByHand/taskInceptCancel</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -2570,7 +2570,7 @@ http://pxyu.xin:8080/ByHand/taskIncept?tlocation_id=xxxxxxxxxxxx&tincept_id=o-1E
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/taskInceptCancel?tlocation_id=xxxxxxxxxxxx&location_id=o-1EY4-QLLANLU7ZPx</pre>
+http://address/ByHand/taskInceptCancel?tlocation_id=xxxxxxxxxxxx&location_id=o-1EY4-QLLANLU7ZPx</pre>
 <h3>出参字段</h3>
 <table>
 <tr>
