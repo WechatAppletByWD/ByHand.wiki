@@ -874,7 +874,7 @@ http://pxyu.xin:8080/ByHand/taskByLocationId?location_id=o-1EY4-QLLANLUqJxW7ZPxV
 <tr>
 <td>msg</td>
 <td>Integer</td>
-<td>信息(具体忘记了)</td>
+<td>信息(0表示发布的任务 1表示接收的任务)</td>
 <td>必传</td>
 </tr>
 <tr>
@@ -928,5 +928,61 @@ http://pxyu.xin:8080/ByHand/taskByLocationId?location_id=o-1EY4-QLLANLUqJxW7ZPxV
 </table>
 <h3>出参示例</h3>
 <pre>
-{"code":"200","msg":"查询该用户创建接收的任务列表成功","time":1528790818671,"data":[{"tlocation_id":"13d280b1-52e6-4ac0-b806-74b278eae712","title":"xxxxxx","content":"xxx","status":0,"tcreate_time":"2018-06-12 15:25:21.0","tend_time":null,"tcancel_time":null,"tcreate_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g","tincept_id":"","type":1,"tavatarUrl":"xxx","avatarUrl":"https://wx.qlogo.cn/mmopen/vi_32/Q0j4TwGTfTLSf9eVs6Qp5SkeeibperoiawRdWqGFiblh9oIb8EXRP6vyJexcdlqDCIkM9VkkpiaajKpFDwoUuHqDhQ/132","reward":5.0,"tincept_time":null,"tachieve_time":null,"timeLimit":"2018-06-11 18:39:31.0","msg":0,"taddress":"xx","longitude":12.0,"latitude":22.0,"distance":484.0,"create_time":0},{"tlocation_id":"11221212121","title":"DFSD","content":"12312","status":-1,"tcreate_time":"2018-06-05 08:38:22.0","tend_time":"2018-06-12 08:41:12.0","tcancel_time":null,"tcreate_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g","tincept_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g","type":0,"tavatarUrl":"","avatarUrl":"","reward":0.0,"tincept_time":null,"tachieve_time":null,"timeLimit":null,"msg":0,"taddress":"","longitude":0.0,"latitude":0.0,"distance":144.0,"create_time":0},{"tlocation_id":"11221212121","title":"DFSD","content":"12312","status":-1,"tcreate_time":"2018-06-05 08:38:22.0","tend_time":"2018-06-12 08:41:12.0","tcancel_time":null,"tcreate_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g","tincept_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g","type":0,"tavatarUrl":"","avatarUrl":"","reward":0.0,"tincept_time":null,"tachieve_time":null,"timeLimit":null,"msg":1,"taddress":"","longitude":0.0,"latitude":0.0,"distance":144.0,"create_time":0}]}</pre>
+{
+"code":"200",
+"msg":"查询该用户创建接收的任务列表成功"
+,"time":1528791331562,
+"data":
+[
+{
+"tlocation_id":"13d280b1-52e6-4ac0-b806-74b278eae712",
+"title":"xxxxxx
+content":"xxx",
+"status":0,
+"tcreate_time":"2018-06-12 15:25:21.0",
+"tend_time":null,
+"tcancel_time":null,
+"tcreate_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
+"tincept_id":"",
+"type":1,
+"tavatarUrl":"xxx",
+"avatarUrl":"https://wx.qlogo.cn/mmopen/vi_32/Q0j4TwGTfTLSf9eVs6Qp5SkeeibperoiawRdWqGFiblh9oIb8EXRP6vyJexcdlqDCIkM9VkkpiaajKpFDwoUuHqDhQ/132",
+"reward":5.0,
+"tincept_time":null,
+"tachieve_time":null,
+"timeLimit":"2018-06-11 18:39:31.0",
+"msg":0,
+"taddress":"xx",
+"longitude":12.0,
+"latitude":22.0,
+"distance":484.0,
+"create_time":0
+},
+{
+"tlocation_id":"11221212121",
+"title":"DFSD",
+"content":"12312",
+"status":-1,
+"tcreate_time":"2018-06-05 08:38:22.0",
+"tend_time":"2018-06-12 08:41:12.0",
+"tcancel_time":null,
+"tcreate_id":"o-1EY4-QLLANLUqJxW7ZPxVTWw6g",
+"tincept_id":"",
+"type":0,
+"tavatarUrl":"",
+"avatarUrl":"",
+"reward":0.0,
+"tincept_time":null,
+"tachieve_time":null,
+"timeLimit":null,
+"msg":0,
+"taddress":"",
+"longitude":0.0,
+"latitude":0.0,
+"distance":144.0,
+"create_time":0
+}
+]
+}
+</pre>
 
