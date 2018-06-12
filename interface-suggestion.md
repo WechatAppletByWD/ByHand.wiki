@@ -1,6 +1,6 @@
 # 意见箱接口
 <h2>生成意见接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/newSuggestion</h3>
+<h3>接口地址:http://address/ByHand/newSuggestion</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -73,7 +73,7 @@
 }
 </pre>
 <h2>重新编辑意见接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/suggestionUpdate</h3>
+<h3>接口地址:http://address/ByHand/suggestionUpdate</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -153,7 +153,7 @@
 }
 </pre>
 <h2>通过id查询意见接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/suggestionById</h3>
+<h3>接口地址:http://address/ByHand/suggestionById</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -172,7 +172,7 @@
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/suggestionById?s_id=7fe56369-396e-4111-8a50-0513c090285b
+http://address/ByHand/suggestionById?s_id=7fe56369-396e-4111-8a50-0513c090285b
 </pre>
 <h3>出参字段</h3>
 <table>
