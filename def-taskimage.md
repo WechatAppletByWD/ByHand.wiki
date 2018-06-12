@@ -14,12 +14,6 @@
 <td>主键id</td>
 </tr>
 <tr>
-<td>username</td>
-<td>varchar</td>
-<td>20</td>
-<td>用户昵称</td>
-</tr>
-<tr>
 <td>pic</td>
 <td>longblob</td>
 <td>0</td>
