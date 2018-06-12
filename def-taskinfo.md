@@ -89,7 +89,7 @@
 <td>msg</td>
 <td>tinyint</td>
 <td>2</td>
-<td>暂无，忘记代表什么了</td>
+<td>0代表发布的任务 1代表接收的任务(参照用户id)</td>
 </tr>
 <tr>
 <td>taddress</td>
