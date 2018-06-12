@@ -155,7 +155,7 @@
 <td>content</td>
 <td>string</td>
 <td>任务内容</td>
-<td>无</td>
+<td>必传</td>
 </tr>
 <tr>
 <td>tcreate_id</td>
