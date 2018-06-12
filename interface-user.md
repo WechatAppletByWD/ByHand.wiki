@@ -1,6 +1,6 @@
 # 用户接口文档
 <h2>生成新用户接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/newUser</h3>
+<h3>接口地址:http://address/ByHand/newUser</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -108,7 +108,7 @@
 }
 </pre>
 <h2>编辑用户信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/userUpdate</h3>
+<h3>接口地址:http://address/ByHand/userUpdate</h3>
 <h3>Method:post</h3>
 <h3>入参</h3>
 <table>
@@ -209,7 +209,7 @@
 }
 </pre>
 <h2>编辑用户地址信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/userUpdateAddress</h3>
+<h3>接口地址:http://address/ByHand/userUpdateAddress</h3>
 <h3>Method:get</h3>
 <h3>入参</h3>
 <table>
@@ -282,7 +282,7 @@
 }
 </pre>
 <h2>获取所有用户信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/getAllUsers</h3>
+<h3>接口地址:http://address/ByHand/getAllUsers</h3>
 <h3>Method:get</h3>
 <h3>出参字段</h3>
 <table>
@@ -435,7 +435,7 @@
 }
 </pre>
 <h2>通过location_id获取用户信息接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/userByLocationId</h3>
+<h3>接口地址:http://address/ByHand/userByLocationId</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -454,7 +454,7 @@
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/userByLocationId?location_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g
+http://address/ByHand/userByLocationId?location_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g
 </pre>
 <h3>出参字段</h3>
 <table>
@@ -607,7 +607,7 @@ http://pxyu.xin:8080/ByHand/userByLocationId?location_id=o-1EY4-QLLANLUqJxW7ZPxV
 }
 </pre>
 <h2>用户是否存在接口</h2>
-<h3>接口地址:http://pxyu.xin:8080/ByHand/userExits</h3>
+<h3>接口地址:http://address/ByHand/userExits</h3>
 <h3>Method:get</h3>
 <h3>入参字段</h3>
 <table>
@@ -626,7 +626,7 @@ http://pxyu.xin:8080/ByHand/userByLocationId?location_id=o-1EY4-QLLANLUqJxW7ZPxV
 </table>
 <h3>入参示例</h3>
 <pre>
-http://pxyu.xin:8080/ByHand/userExits?location_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g
+http://address/ByHand/userExits?location_id=o-1EY4-QLLANLUqJxW7ZPxVTWw6g
 </pre>
 <h3>出参字段</h3>
 <table>
