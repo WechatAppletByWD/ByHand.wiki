@@ -154,6 +154,12 @@
 <td>用户使用的设备型号</td>
 <td>必传</td>
 </tr>
+<tr>
+<td>address</td>
+<td>string</td>
+<td>用户地址</td>
+<td>必传</td>
+</tr>
 </table>
 <h3>入参示例</h3>
 <pre>
@@ -163,7 +169,8 @@
 	"qq":"56438912",
 	"tel":"18867453321",
 	"ip":"34.234.123.122",
-	"device":"iphone"
+	"device":"iphone",
+        "address":"xxxx"
 }
 </pre>
 <h3>出参字段</h3>
