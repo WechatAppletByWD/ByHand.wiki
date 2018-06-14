@@ -189,4 +189,13 @@ http://address/ByHand/getAllApi
 ]
 }
 </pre>
+<h2>接口地址错误接口</h2>
+<h3>接口地址:http://address/ByHand/....</h3>
+<h3>返回数据示例</h3>
+<pre>
+404!
 
+The page you are looking for has not been found!
+
+The page you are looking for might have been removed, had its name changed, or unavailable. 
+</pre>
